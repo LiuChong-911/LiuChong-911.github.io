@@ -28,6 +28,19 @@ I am a member of [WHU-USI3DV](https://github.com/WHU-USI3DV), please check advan
 # 📝 Publications
 **\* denotes equal contributions and † denotes the corresponding author.**
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv 2026</div><img src='../images/WHU-Road3D.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+  
+WHU-Road3D: A dataset and benchmark towards fine-grained road surface mapping
+
+Xiaoxin Mi, Zhen Cao, **Chong Liu**, Yuhao Li, Zhen Dong
+
+<span style="color:#1E90FF">**Arxiv 2026**</span>
+
+[[Paper]](https://arxiv.org/pdf/2611.25873), [[DataSet]](https://github.com/WHU-USI3DV/WHU-Road3D.git)
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv 2026</div><img src='../images/WHU-Infra3D-‌Teaser.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
   
